@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Tambah Jasa" android:textSize="24sp" android:textStyle="bold" />
+        <EditText android:id="@+id/etNamaPenyedia" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:hint="Nama penyedia" />
+        <EditText android:id="@+id/etNomorHP" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Nomor HP penyedia" android:inputType="phone" />
+        <EditText android:id="@+id/etNamaJasa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Nama jasa" />
+        <EditText android:id="@+id/etDeskripsiSingkat" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Deskripsi singkat" />
+        <EditText android:id="@+id/etUraian" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Uraian deskripsi" android:lines="3" />
+        <EditText android:id="@+id/etRating" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Rating (1-5)" android:inputType="number" />
+        <Button android:id="@+id/btnPickImage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Pilih Gambar Jasa" />
+        <TextView android:id="@+id/tvImageUri" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Belum ada gambar dipilih" android:textSize="12sp" />
+        <Button android:id="@+id/btnSimpanJasa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Simpan Jasa" />
+        <ProgressBar android:id="@+id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

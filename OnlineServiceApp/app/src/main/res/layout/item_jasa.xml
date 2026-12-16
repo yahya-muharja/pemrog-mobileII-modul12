@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="6dp" app:cardCornerRadius="10dp" app:cardElevation="4dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/tvNamaJasa" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="18sp" android:textStyle="bold" tools:text="Jasa Desain Logo" />
+        <TextView android:id="@+id/tvNamaPenyedia" android:layout_width="match_parent" android:layout_height="wrap_content" tools:text="Penyedia" />
+        <TextView android:id="@+id/tvDeskripsi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" tools:text="Deskripsi singkat" />
+        <TextView android:id="@+id/tvRating" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textStyle="bold" tools:text="Rating: 5/5" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
